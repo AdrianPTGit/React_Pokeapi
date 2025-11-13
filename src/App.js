@@ -48,52 +48,55 @@ function App() {
 
   // Si ya hay datos, renderiza toda la información del Pokémon
   return (
-    <div style={{ textAlign: "center", fontFamily: "Arial" }}>
-      
-      {/* Nombre del Pokémon en mayúsculas */}
-      <h1>{pokemon.name.toUpperCase()}</h1>
 
+    <div class="container">
+  <div class="row">
+    <div class="col-4">
+         {/* Nombre del Pokémon en mayúsculas */}
+      <h1 className='pokemon-text'>{pokemon.name.toUpperCase()}</h1>
       {/* Imagen principal del Pokémon */}
       <img src={pokemon.sprites.front_default} alt={pokemon.name} width="150" />
-
+    </div>
+    <div class="col-4">
       {/* Datos básicos: altura, peso y experiencia */}
-      <h3>🧬 Datos básicos</h3>
-      <p>Altura: {pokemon.height}</p>
-      <p>Peso: {pokemon.weight}</p>
-      <p>Base experiencia: {pokemon.base_experience}</p>
-
+      <h3 className='pokemon-small'>🧬 Datos básicos</h3>
+      <p><span className='fs-4 text-dark'>Altura: </span> <span className='fs-4 badge bg-danger text-wrap'>{pokemon.height}</span></p>
+      <p><span className='fs-4 text-dark'>Peso: </span><span className='fs-4 badge bg-danger text-wrap'>{pokemon.weight}</span> </p>
+      <p><span className='fs-4 text-dark'>Base experiencia: </span><span className='fs-4 badge bg-danger text-wrap'>{pokemon.base_experience}</span> </p>
       {/* Tipos (por ejemplo: eléctrico, fuego, etc.) */}
-      <h3>⚡ Tipos</h3>
+      <h3 className='pokemon-small' >⚡ Tipos</h3>
       <ul>
         {pokemon.types.map((t) => (
-          <li key={t.type.name}>{t.type.name}</li>
+          <li className='fs-4 badge bg-danger text-wrap p-2 m-1' key={t.type.name}>{t.type.name}</li>
         ))}
       </ul>
-
-      {/* Habilidades (por ejemplo: static, lightning-rod, etc.) */}
-      <h3>💪 Habilidades</h3>
+       {/* Habilidades (por ejemplo: static, lightning-rod, etc.) */}
+      <h3 className='pokemon-small'>💪 Habilidades</h3>
       <ul>
         {pokemon.abilities.map((a) => (
-          <li key={a.ability.name}>{a.ability.name}</li>
+          <li className='fs-4 badge bg-danger text-wrap p-2 m-1' key={a.ability.name} >{a.ability.name} </li>
         ))}
       </ul>
-
-      {/* Estadísticas (HP, ataque, defensa, velocidad, etc.) */}
-      <h3>📊 Estadísticas</h3>
+    </div>
+    <div class="col-4">
+       {/* Estadísticas (HP, ataque, defensa, velocidad, etc.) */}
+      <h3 className='pokemon-small'>📊 Estadísticas</h3>
       <ul>
         {pokemon.stats.map((s) => (
-          <li key={s.stat.name}>
-            {s.stat.name}: {s.base_stat}
+          <li className='fs-4 text-dark'  key={s.stat.name}>
+            {s.stat.name}: <span className='fs-4 badge bg-danger text-wrap p-2 m-1' >{s.base_stat}</span> 
           </li>
         ))}
       </ul>
-
       {/* Sprites (imágenes desde distintos ángulos y versiones shiny) */}
-      <h3>🎨 Sprites</h3>
+      <h3 className='pokemon-small'>🎨 Sprites</h3>
       <img src={pokemon.sprites.back_default} alt="back" width="100" />
       <img src={pokemon.sprites.front_shiny} alt="front shiny" width="100" />
       <img src={pokemon.sprites.back_shiny} alt="back shiny" width="100" />
     </div>
+  </div>
+</div>
+
   );
 }
 
