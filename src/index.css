@@ -1,13 +1,65 @@
 body {
-  margin: 0;
+  margin: 0px;
+  padding: 20px;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #ff1100, #f0f0f0, #837e83); /* Degradado estilo Pokémon */
+  /* Para que ocupe toda la pantalla y no se repita */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* opcional, se queda fijo al hacer scroll */
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.pokemon-text {
+  font-family: 'Luckiest Guy', cursive;
+  /* Fuente estilo cartoon */
+  font-size: 70px;
+  color: #FFD700;
+  /* Amarillo brillante */
+  text-transform: uppercase;
+  letter-spacing: 3px;
+
+  /* Borde oscuro */
+  -webkit-text-stroke: 4px #2E2E2E;
+
+  /* Sombra para efecto más cartoon */
+  text-shadow:
+    2px 2px 0 #FF0000,
+    -2px -2px 0 #FF0000,
+    2px -2px 0 #FF0000,
+    -2px 2px 0 #FF0000;
+
+  display: inline-block;
+  margin: 50px;
+}
+
+.pokemon-small {
+  font-family: 'Luckiest Guy', cursive;
+  /* Fuente estilo cartoon */
+  font-size: 30px;
+  /* Tamaño pequeño */
+  color: #FFD700;
+  /* Amarillo brillante */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  /* Borde oscuro */
+  -webkit-text-stroke: 1px #2E2E2E;
+
+  /* Sombra ligera para estilo cartoon */
+  text-shadow:
+    1px 1px 0 #FF0000,
+    -1px -1px 0 #FF0000,
+    1px -1px 0 #FF0000,
+    -1px 1px 0 #FF0000;
+
+  display: inline-block;
 }
