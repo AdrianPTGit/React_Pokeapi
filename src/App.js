@@ -60,21 +60,21 @@ function App() {
     <div class="col-4">
       {/* Datos básicos: altura, peso y experiencia */}
       <h3 className='pokemon-small'>🧬 Datos básicos</h3>
-      <p><span className='fs-4 text-dark'>Altura: </span> <span className='fs-4 badge bg-danger text-wrap'>{pokemon.height}</span></p>
-      <p><span className='fs-4 text-dark'>Peso: </span><span className='fs-4 badge bg-danger text-wrap'>{pokemon.weight}</span> </p>
-      <p><span className='fs-4 text-dark'>Base experiencia: </span><span className='fs-4 badge bg-danger text-wrap'>{pokemon.base_experience}</span> </p>
+      <p><span className='fs-4 text-dark'>Altura: </span> <span className='fs-4 badge bg-danger text-wrap text-primary'>{pokemon.height}</span></p>
+      <p><span className='fs-4 text-dark'>Peso: </span><span className='fs-4 badge bg-danger text-wrap text-primary'>{pokemon.weight}</span> </p>
+      <p><span className='fs-4 text-dark'>Base experiencia: </span><span className='fs-4 badge bg-danger text-wrap text-primary'>{pokemon.base_experience}</span> </p>
       {/* Tipos (por ejemplo: eléctrico, fuego, etc.) */}
       <h3 className='pokemon-small' >⚡ Tipos</h3>
       <ul>
         {pokemon.types.map((t) => (
-          <li className='fs-4 badge bg-danger text-wrap p-2 m-1' key={t.type.name}>{t.type.name}</li>
+          <li className='fs-4 badge bg-danger text-wrap p-2 m-1 text-primary' key={t.type.name}>{t.type.name}</li>
         ))}
       </ul>
        {/* Habilidades (por ejemplo: static, lightning-rod, etc.) */}
       <h3 className='pokemon-small'>💪 Habilidades</h3>
       <ul>
         {pokemon.abilities.map((a) => (
-          <li className='fs-4 badge bg-danger text-wrap p-2 m-1' key={a.ability.name} >{a.ability.name} </li>
+          <li className='fs-4 badge bg-danger text-wrap p-2 m-1 text-primary' key={a.ability.name} >{a.ability.name} </li>
         ))}
       </ul>
     </div>
@@ -84,7 +84,7 @@ function App() {
       <ul>
         {pokemon.stats.map((s) => (
           <li className='fs-4 text-dark'  key={s.stat.name}>
-            {s.stat.name}: <span className='fs-4 badge bg-danger text-wrap p-2 m-1' >{s.base_stat}</span> 
+            {s.stat.name}: <span className='fs-4 badge bg-danger text-wrap p-2 m-1 text-primary' >{s.base_stat}</span> 
           </li>
         ))}
       </ul>

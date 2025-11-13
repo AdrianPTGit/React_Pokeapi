@@ -56,10 +56,10 @@ code {
 
   /* Sombra ligera para estilo cartoon */
   text-shadow:
-    1px 1px 0 #FF0000,
-    -1px -1px 0 #FF0000,
-    1px -1px 0 #FF0000,
-    -1px 1px 0 #FF0000;
+    1px 1px 0 #1e00ff,
+    -1px -1px 0 #1e00ff,
+    1px -1px 0 #1e00ff,
+    -1px 1px 0 #1e00ff;
 
   display: inline-block;
 }
